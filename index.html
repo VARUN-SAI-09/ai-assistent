@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeMate AI - Coding Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo">⚡ CodeMate <span>AI</span></div>
+
+        <button class="new-chat" id="newChat">+ New Chat</button>
+
+        <h4>AI TOOLS</h4>
+
+        <button class="tool active" data-tool="chat">💬 AI Chat</button>
+        <button class="tool" data-tool="generate">⌨️ Code Generator</button>
+        <button class="tool" data-tool="explain">📖 Code Explainer</button>
+        <button class="tool" data-tool="debug">🐛 Bug Fixer</button>
+        <button class="tool" data-tool="convert">🔄 Code Converter</button>
+
+        <h4>RECENT CHATS</h4>
+        <div id="history" class="history"></div>
+
+        <div class="sidebar-bottom">
+            <div class="profile">
+                <div class="avatar">V</div>
+                <div>
+                    <strong>Developer</strong>
+                    <small>Free Plan</small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+        <header class="topbar">
+            <div>
+                <h3>AI Coding Assistant</h3>
+                <small>Your personal programming companion</small>
+            </div>
+            <button id="themeToggle" class="theme-btn">☀️</button>
+        </header>
+
+        <section class="chat-area" id="chatArea">
+
+            <div class="welcome" id="welcome">
+                <div class="welcome-icon">⚡</div>
+
+                <h1>Build Something <span>Amazing.</span></h1>
+
+                <p>
+                    Welcome to CodeMate AI. Ask questions, generate code,
+                    fix errors and improve your programming skills.
+                </p>
+
+                <div class="suggestions">
+                    <button class="suggestion"
+                    data-prompt="Write a Python program to check prime numbers">
+                        🐍 Generate Python Code
+                    </button>
+
+                    <button class="suggestion"
+                    data-prompt="Explain HTML, CSS and JavaScript">
+                        📚 Explain Programming
+                    </button>
+
+                    <button class="suggestion"
+                    data-prompt="Help me debug this JavaScript code">
+                        🐛 Debug My Code
+                    </button>
+
+                    <button class="suggestion"
+                    data-prompt="Create a simple calculator using JavaScript">
+                        💻 Build a Project
+                    </button>
+                </div>
+            </div>
+
+            <div id="messages" class="messages"></div>
+
+        </section>
+
+        <!-- INPUT AREA -->
+        <footer class="input-section">
+
+            <div class="input-box">
+                <textarea
+                    id="userInput"
+                    placeholder="Ask CodeMate AI anything about programming..."
+                    rows="1"></textarea>
+
+                <button id="sendBtn">➤</button>
+            </div>
+
+            <div class="input-info">
+                <span>⚡ CodeMate AI Assistant</span>
+                <span>Press Enter to send · Shift + Enter for new line</span>
+            </div>
+
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
