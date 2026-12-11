@@ -9,102 +9,209 @@
 </head>
 <body>
 
-<div class="app">
+<div class="container">
 
-    <!-- SIDEBAR -->
+    <!-- Sidebar -->
     <aside class="sidebar">
-        <div class="logo">⚡ CodeMate <span>AI</span></div>
 
-        <button class="new-chat" id="newChat">+ New Chat</button>
+        <div class="logo">
+            ⚡ CodeMate <span>AI</span>
+        </div>
+
+        <a href="#" class="new-chat">+ New Chat</a>
 
         <h4>AI TOOLS</h4>
 
-        <button class="tool active" data-tool="chat">💬 AI Chat</button>
-        <button class="tool" data-tool="generate">⌨️ Code Generator</button>
-        <button class="tool" data-tool="explain">📖 Code Explainer</button>
-        <button class="tool" data-tool="debug">🐛 Bug Fixer</button>
-        <button class="tool" data-tool="convert">🔄 Code Converter</button>
+        <nav>
+            <a href="#chat" class="active">💬 AI Chat</a>
+            <a href="#generator">⌨️ Code Generator</a>
+            <a href="#explainer">📖 Code Explainer</a>
+            <a href="#debugger">🐛 Bug Fixer</a>
+            <a href="#converter">🔄 Code Converter</a>
+        </nav>
 
         <h4>RECENT CHATS</h4>
-        <div id="history" class="history"></div>
 
-        <div class="sidebar-bottom">
-            <div class="profile">
-                <div class="avatar">V</div>
-                <div>
-                    <strong>Developer</strong>
-                    <small>Free Plan</small>
-                </div>
+        <div class="recent">
+            <a href="#">Python Prime Number</a>
+            <a href="#">HTML Website Design</a>
+            <a href="#">Java Calculator</a>
+            <a href="#">JavaScript Basics</a>
+        </div>
+
+        <div class="profile">
+            <div class="avatar">V</div>
+            <div>
+                <h4>Developer</h4>
+                <p>Free Plan</p>
             </div>
         </div>
+
     </aside>
 
-    <!-- MAIN CONTENT -->
+    <!-- Main Content -->
     <main class="main">
 
-        <header class="topbar">
+        <!-- Header -->
+        <header class="header">
             <div>
-                <h3>AI Coding Assistant</h3>
-                <small>Your personal programming companion</small>
+                <h2>AI Coding Assistant</h2>
+                <p>Your personal programming companion</p>
             </div>
-            <button id="themeToggle" class="theme-btn">☀️</button>
+
+            <div class="status">
+                <span></span> AI Assistant
+            </div>
         </header>
 
-        <section class="chat-area" id="chatArea">
+        <!-- Welcome Section -->
+        <section class="welcome" id="chat">
 
-            <div class="welcome" id="welcome">
-                <div class="welcome-icon">⚡</div>
+            <div class="welcome-icon">⚡</div>
 
-                <h1>Build Something <span>Amazing.</span></h1>
+            <h1>Build Something <span>Amazing.</span></h1>
 
-                <p>
-                    Welcome to CodeMate AI. Ask questions, generate code,
-                    fix errors and improve your programming skills.
-                </p>
+            <p>
+                Welcome to CodeMate AI. Your intelligent coding
+                companion to generate code, understand programming
+                and improve your development skills.
+            </p>
 
-                <div class="suggestions">
-                    <button class="suggestion"
-                    data-prompt="Write a Python program to check prime numbers">
-                        🐍 Generate Python Code
-                    </button>
+            <!-- Suggestion Cards -->
+            <div class="cards">
 
-                    <button class="suggestion"
-                    data-prompt="Explain HTML, CSS and JavaScript">
-                        📚 Explain Programming
-                    </button>
+                <a href="#generator" class="card">
+                    <div class="card-icon">⌨️</div>
+                    <h3>Code Generator</h3>
+                    <p>Generate code using simple text prompts.</p>
+                </a>
 
-                    <button class="suggestion"
-                    data-prompt="Help me debug this JavaScript code">
-                        🐛 Debug My Code
-                    </button>
+                <a href="#explainer" class="card">
+                    <div class="card-icon">📖</div>
+                    <h3>Code Explainer</h3>
+                    <p>Understand code step by step.</p>
+                </a>
 
-                    <button class="suggestion"
-                    data-prompt="Create a simple calculator using JavaScript">
-                        💻 Build a Project
-                    </button>
-                </div>
+                <a href="#debugger" class="card">
+                    <div class="card-icon">🐛</div>
+                    <h3>Bug Fixer</h3>
+                    <p>Identify errors and learn debugging.</p>
+                </a>
+
+                <a href="#converter" class="card">
+                    <div class="card-icon">🔄</div>
+                    <h3>Code Converter</h3>
+                    <p>Explore different programming languages.</p>
+                </a>
+
             </div>
-
-            <div id="messages" class="messages"></div>
 
         </section>
 
-        <!-- INPUT AREA -->
-        <footer class="input-section">
+        <!-- Code Generator -->
+        <section class="tool-section" id="generator">
 
-            <div class="input-box">
-                <textarea
-                    id="userInput"
-                    placeholder="Ask CodeMate AI anything about programming..."
-                    rows="1"></textarea>
-
-                <button id="sendBtn">➤</button>
+            <div class="section-heading">
+                <h2>⌨️ Code Generator</h2>
+                <p>Generate programming examples from your ideas.</p>
             </div>
 
-            <div class="input-info">
-                <span>⚡ CodeMate AI Assistant</span>
-                <span>Press Enter to send · Shift + Enter for new line</span>
+            <div class="language-select">
+                <label>Select Programming Language</label>
+                <select>
+                    <option>Python</option>
+                    <option>Java</option>
+                    <option>C</option>
+                    <option>C++</option>
+                    <option>JavaScript</option>
+                    <option>HTML</option>
+                </select>
             </div>
+
+            <div class="prompt-box">
+                <textarea placeholder="Describe the code you want to generate..."></textarea>
+                <a href="#" class="generate-btn">⚡ Generate Code</a>
+            </div>
+
+        </section>
+
+        <!-- Code Explainer -->
+        <section class="tool-section" id="explainer">
+
+            <div class="section-heading">
+                <h2>📖 Code Explainer</h2>
+                <p>Understand programming concepts easily.</p>
+            </div>
+
+            <div class="prompt-box">
+                <textarea placeholder="Paste your code here to understand it..."></textarea>
+                <a href="#" class="generate-btn">Explain Code</a>
+            </div>
+
+        </section>
+
+        <!-- Bug Fixer -->
+        <section class="tool-section" id="debugger">
+
+            <div class="section-heading">
+                <h2>🐛 Bug Fixer</h2>
+                <p>Find programming errors and explore possible solutions.</p>
+            </div>
+
+            <div class="prompt-box">
+                <textarea placeholder="Paste your code and describe the error..."></textarea>
+                <a href="#" class="generate-btn">Fix My Code</a>
+            </div>
+
+        </section>
+
+        <!-- Code Converter -->
+        <section class="tool-section" id="converter">
+
+            <div class="section-heading">
+                <h2>🔄 Code Converter</h2>
+                <p>Explore code conversion between languages.</p>
+            </div>
+
+            <div class="language-select">
+                <label>Convert From</label>
+                <select>
+                    <option>Python</option>
+                    <option>Java</option>
+                    <option>C</option>
+                    <option>JavaScript</option>
+                </select>
+
+                <label>Convert To</label>
+                <select>
+                    <option>Java</option>
+                    <option>Python</option>
+                    <option>C</option>
+                    <option>JavaScript</option>
+                </select>
+            </div>
+
+            <div class="prompt-box">
+                <textarea placeholder="Paste your code here..."></textarea>
+                <a href="#" class="generate-btn">Convert Code</a>
+            </div>
+
+        </section>
+
+        <!-- Chat Input -->
+        <footer class="chat-footer">
+
+            <div class="chat-input">
+                <input type="text"
+                placeholder="Ask CodeMate AI anything about programming...">
+
+                <a href="#chat" class="send-btn">➤</a>
+            </div>
+
+            <p>
+                ⚡ Powered by CodeMate AI |
+                Your personal coding assistant
+            </p>
 
         </footer>
 
@@ -112,6 +219,5 @@
 
 </div>
 
-<script src="script.js"></script>
 </body>
 </html>
